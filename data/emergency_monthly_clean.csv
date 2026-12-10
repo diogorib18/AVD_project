@@ -1167,11 +1167,7 @@
 2022-03-01,2022,3,Lisboa e Vale do Tejo,"Centro Hospitalar Universitário Lisboa Central, EPE",53.0,866.0,5506.0,5236.0,299.0,,10920.0,22880.0
 2022-04-01,2022,4,Lisboa e Vale do Tejo,"Centro Hospitalar Universitário Lisboa Central, EPE",46.0,835.0,5556.0,4811.0,297.0,,8623.0,20168.0
 2022-05-01,2022,5,Lisboa e Vale do Tejo,"Centro Hospitalar Universitário Lisboa Central, EPE",64.0,859.0,6195.0,5418.0,340.0,,9833.0,22709.0
-2022-06-01,2022,6,Lisboa e Vale do Tejo,"Centro Hospitalar Universitário Lisboa Central, EPE",60.0,794.0,5786.0,5387.0,,,7854.0,20180.0
-2022-07-01,2022,7,Lisboa e Vale do Tejo,"Centro Hospitalar Universitário Lisboa Central, EPE",78.0,813.0,5925.0,5033.0,,225.0,7819.0,19893.0
-2022-08-01,2022,8,Lisboa e Vale do Tejo,"Centro Hospitalar Universitário Lisboa Central, EPE",51.0,759.0,5932.0,4996.0,,321.0,6795.0,18854.0
-2022-09-01,2022,9,Lisboa e Vale do Tejo,"Centro Hospitalar Universitário Lisboa Central, EPE",57.0,778.0,6166.0,4588.0,,262.0,7636.0,19487.0
-2022-10-01,2022,10,Lisboa e Vale do Tejo,"Centro Hospitalar Universitário Lisboa Central, EPE",48.0,711.0,5080.0,4310.0,,,9229.0,19647.0
+2022-10-01,2022,10,Lisboa e Vale do Tejo,"Centro Hospitalar Universitário Lisboa Central, EPE",,,,,,,,
 2022-11-01,2022,11,Lisboa e Vale do Tejo,"Centro Hospitalar Universitário Lisboa Central, EPE",46.0,911.0,6743.0,5228.0,335.0,,12837.0,26252.0
 2022-12-01,2022,12,Lisboa e Vale do Tejo,"Centro Hospitalar Universitário Lisboa Central, EPE",65.0,864.0,5377.0,4535.0,347.0,0.0,8992.0,20180.0
 2023-01-01,2023,1,Lisboa e Vale do Tejo,"Centro Hospitalar Universitário Lisboa Central, EPE",57.0,813.0,5546.0,4548.0,428.0,47.0,8835.0,20274.0
@@ -1458,9 +1454,8 @@
 2013-07-01,2013,7,Norte,"Centro Hospitalar Universitário de São João, EPE",109.0,2772.0,10544.0,6077.0,670.0,210.0,4321.0,24703.0
 2013-08-01,2013,8,Norte,"Centro Hospitalar Universitário de São João, EPE",90.0,1899.0,8547.0,5049.0,393.0,183.0,6247.0,22408.0
 2013-09-01,2013,9,Norte,"Centro Hospitalar Universitário de São João, EPE",89.0,2082.0,8133.0,4347.0,401.0,194.0,7538.0,22784.0
-2013-10-01,2013,10,Norte,"Centro Hospitalar Universitário de São João, EPE",,,,,,,,24582.0
-2013-11-01,2013,11,Norte,"Centro Hospitalar Universitário de São João, EPE",,,,,,,,23115.0
-2013-12-01,2013,12,Norte,"Centro Hospitalar Universitário de São João, EPE",79.0,2422.0,7938.0,4379.0,400.0,184.0,,23601.0
+2013-11-01,2013,11,Norte,"Centro Hospitalar Universitário de São João, EPE",,,,,,,,
+2013-12-01,2013,12,Norte,"Centro Hospitalar Universitário de São João, EPE",79.0,2422.0,7938.0,4379.0,400.0,184.0,8199.0,23601.0
 2014-01-01,2014,1,Norte,"Centro Hospitalar Universitário de São João, EPE",112.0,2229.0,8268.0,4323.0,392.0,211.0,8898.0,24433.0
 2014-02-01,2014,2,Norte,"Centro Hospitalar Universitário de São João, EPE",120.0,1976.0,7180.0,3760.0,373.0,166.0,7481.0,21056.0
 2014-03-01,2014,3,Norte,"Centro Hospitalar Universitário de São João, EPE",108.0,2135.0,8167.0,4766.0,435.0,218.0,8738.0,24567.0
@@ -3032,21 +3027,9 @@
 2015-01-01,2015,1,Alentejo,"Hospital Espírito Santo de Évora, EPE",41.0,850.0,2268.0,910.0,13.0,264.0,2161.0,6507.0
 2015-02-01,2015,2,Alentejo,"Hospital Espírito Santo de Évora, EPE",38.0,753.0,2103.0,710.0,10.0,198.0,1655.0,5467.0
 2015-03-01,2015,3,Alentejo,"Hospital Espírito Santo de Évora, EPE",27.0,591.0,1727.0,686.0,14.0,202.0,2786.0,6033.0
-2015-04-01,2015,4,Alentejo,"Hospital Espírito Santo de Évora, EPE",,,,,,,17257.0,5852.0
-2015-05-01,2015,5,Alentejo,"Hospital Espírito Santo de Évora, EPE",,,,,,,6625.0,6625.0
-2015-06-01,2015,6,Alentejo,"Hospital Espírito Santo de Évora, EPE",,,,,,,5892.0,5892.0
-2015-07-01,2015,7,Alentejo,"Hospital Espírito Santo de Évora, EPE",,,,,,,5837.0,5837.0
-2015-08-01,2015,8,Alentejo,"Hospital Espírito Santo de Évora, EPE",,,,,,,5535.0,5535.0
-2015-09-01,2015,9,Alentejo,"Hospital Espírito Santo de Évora, EPE",,,,,,,6642.0,6642.0
-2015-10-01,2015,10,Alentejo,"Hospital Espírito Santo de Évora, EPE",,,,,,,5279.0,5279.0
-2015-11-01,2015,11,Alentejo,"Hospital Espírito Santo de Évora, EPE",,,,,,,,7436.0
-2015-12-01,2015,12,Alentejo,"Hospital Espírito Santo de Évora, EPE",,,,,,,,5235.0
-2016-01-01,2016,1,Alentejo,"Hospital Espírito Santo de Évora, EPE",,,,,,,,6705.0
-2016-02-01,2016,2,Alentejo,"Hospital Espírito Santo de Évora, EPE",,,,,,,5924.0,5924.0
-2016-03-01,2016,3,Alentejo,"Hospital Espírito Santo de Évora, EPE",,,,,,,5995.0,5995.0
-2016-04-01,2016,4,Alentejo,"Hospital Espírito Santo de Évora, EPE",,,,,,,6184.0,6184.0
-2016-05-01,2016,5,Alentejo,"Hospital Espírito Santo de Évora, EPE",,,,,,,,6748.0
-2016-06-01,2016,6,Alentejo,"Hospital Espírito Santo de Évora, EPE",,,,,,,,6407.0
+2015-07-01,2015,7,Alentejo,"Hospital Espírito Santo de Évora, EPE",,,,,,,,
+2015-12-01,2015,12,Alentejo,"Hospital Espírito Santo de Évora, EPE",,,,,,,,
+2016-06-01,2016,6,Alentejo,"Hospital Espírito Santo de Évora, EPE",,,,,,,,
 2016-07-01,2016,7,Alentejo,"Hospital Espírito Santo de Évora, EPE",18.0,957.0,2669.0,2226.0,121.0,2212.0,,6298.0
 2016-08-01,2016,8,Alentejo,"Hospital Espírito Santo de Évora, EPE",3.0,217.0,1402.0,1250.0,55.0,192.0,,5939.0
 2016-09-01,2016,9,Alentejo,"Hospital Espírito Santo de Évora, EPE",2.0,95.0,332.0,260.0,16.0,44.0,,5941.0
@@ -4295,41 +4278,6 @@
 2026-07-01,2026,7,Centro,"Unidade Local de Saúde da Cova da Beira, EPE",16.0,343.0,4028.0,1466.0,21.0,144.0,7.0,6025.0
 2026-08-01,2026,8,Centro,"Unidade Local de Saúde da Cova da Beira, EPE",14.0,351.0,4168.0,1505.0,20.0,206.0,6.0,6270.0
 2013-01-01,2013,1,Centro,"Unidade Local de Saúde da Guarda, EPE",28.0,679.0,2484.0,3375.0,40.0,429.0,321.0,7356.0
-2013-02-01,2013,2,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,14257.0,7222.0
-2013-03-01,2013,3,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,7689.0,7689.0
-2013-04-01,2013,4,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,6884.0,6884.0
-2013-05-01,2013,5,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,7222.0,7222.0
-2013-06-01,2013,6,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,7066.0,7066.0
-2013-07-01,2013,7,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,7549.0,7549.0
-2013-08-01,2013,8,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,7839.0,7839.0
-2013-09-01,2013,9,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,6566.0,6566.0
-2013-10-01,2013,10,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,6989.0,6989.0
-2013-11-01,2013,11,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,6777.0,6777.0
-2013-12-01,2013,12,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,7120.0,7120.0
-2014-01-01,2014,1,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,7546.0,7546.0
-2014-02-01,2014,2,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,6665.0,6665.0
-2014-03-01,2014,3,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,7291.0,7291.0
-2014-04-01,2014,4,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,7163.0,7163.0
-2014-05-01,2014,5,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,6968.0,6968.0
-2014-06-01,2014,6,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,7021.0,7021.0
-2014-07-01,2014,7,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,7263.0,7263.0
-2014-08-01,2014,8,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,9005.0,9005.0
-2014-09-01,2014,9,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,7709.0,7709.0
-2014-10-01,2014,10,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,8530.0,8530.0
-2014-11-01,2014,11,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,7850.0,7850.0
-2014-12-01,2014,12,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,8694.0,8694.0
-2015-01-01,2015,1,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,10383.0,10383.0
-2015-02-01,2015,2,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,8852.0,8852.0
-2015-03-01,2015,3,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,8558.0,8558.0
-2015-04-01,2015,4,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,7842.0,7842.0
-2015-05-01,2015,5,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,8472.0,8472.0
-2015-06-01,2015,6,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,7995.0,7995.0
-2015-07-01,2015,7,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,8528.0,8528.0
-2015-08-01,2015,8,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,9009.0,9009.0
-2015-09-01,2015,9,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,7545.0,7545.0
-2015-10-01,2015,10,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,8316.0,8316.0
-2015-11-01,2015,11,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,7976.0,7976.0
-2015-12-01,2015,12,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,8646.0,8646.0
 2016-01-01,2016,1,Centro,"Unidade Local de Saúde da Guarda, EPE",31.0,978.0,3758.0,3645.0,57.0,273.0,322.0,9064.0
 2016-02-01,2016,2,Centro,"Unidade Local de Saúde da Guarda, EPE",31.0,939.0,3642.0,3387.0,48.0,255.0,322.0,8624.0
 2016-03-01,2016,3,Centro,"Unidade Local de Saúde da Guarda, EPE",23.0,763.0,4011.0,3854.0,253.0,214.0,420.0,9538.0
@@ -4342,13 +4290,8 @@
 2016-10-01,2016,10,Centro,"Unidade Local de Saúde da Guarda, EPE",26.0,539.0,3826.0,3186.0,180.0,231.0,338.0,8326.0
 2016-11-01,2016,11,Centro,"Unidade Local de Saúde da Guarda, EPE",15.0,236.0,1970.0,3346.0,2009.0,174.0,525.0,8275.0
 2016-12-01,2016,12,Centro,"Unidade Local de Saúde da Guarda, EPE",24.0,735.0,3953.0,3717.0,134.0,203.0,300.0,9066.0
-2017-01-01,2017,1,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,9600.0,9600.0
-2017-02-01,2017,2,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,7616.0,7616.0
-2017-03-01,2017,3,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,8417.0,8417.0
-2017-04-01,2017,4,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,7899.0,7899.0
-2017-05-01,2017,5,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,,8387.0
-2017-06-01,2017,6,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,,8100.0
-2017-07-01,2017,7,Centro,"Unidade Local de Saúde da Guarda, EPE",10.0,638.0,3877.0,2859.0,208.0,242.0,,8255.0
+2017-06-01,2017,6,Centro,"Unidade Local de Saúde da Guarda, EPE",,,,,,,,
+2017-07-01,2017,7,Centro,"Unidade Local de Saúde da Guarda, EPE",10.0,638.0,3877.0,2859.0,208.0,242.0,421.0,8255.0
 2017-08-01,2017,8,Centro,"Unidade Local de Saúde da Guarda, EPE",15.0,616.0,4343.0,3144.0,243.0,269.0,347.0,8977.0
 2017-09-01,2017,9,Centro,"Unidade Local de Saúde da Guarda, EPE",12.0,541.0,3634.0,2556.0,183.0,240.0,397.0,7563.0
 2017-10-01,2017,10,Centro,"Unidade Local de Saúde da Guarda, EPE",9.0,579.0,3964.0,3045.0,246.0,359.0,471.0,8673.0
@@ -5296,8 +5239,7 @@
 2026-07-01,2026,7,Norte,"Unidade Local de Saúde de São João, EPE",116.0,2184.0,8587.0,3337.0,639.0,0.0,7076.0,21939.0
 2026-08-01,2026,8,Norte,"Unidade Local de Saúde de São João, EPE",94.0,2095.0,8431.0,3356.0,610.0,0.0,6477.0,21063.0
 2024-01-01,2024,1,Norte,"Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE",50.0,1736.0,10886.0,5001.0,91.0,544.0,0.0,18308.0
-2024-02-01,2024,2,Norte,"Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE",46.0,1490.0,10315.0,4674.0,117.0,476.0,1.0,
-2024-03-01,2024,3,Norte,"Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE",,,,,,,,
+2024-02-01,2024,2,Norte,"Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE",46.0,1490.0,10315.0,4674.0,117.0,476.0,1.0,17119.0
 2024-04-01,2024,4,Norte,"Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE",,,,,,,,
 2024-05-01,2024,5,Norte,"Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE",38.0,1668.0,12847.0,5925.0,154.0,576.0,0.0,21208.0
 2024-06-01,2024,6,Norte,"Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE",33.0,1508.0,12445.0,5593.0,147.0,556.0,1.0,20283.0
@@ -5911,43 +5853,8 @@
 2026-06-01,2026,6,Lisboa e Vale do Tejo,"Unidade Local de Saúde do Estuário do Tejo, EPE",20.0,656.0,4468.0,1729.0,108.0,342.0,50.0,7373.0
 2026-07-01,2026,7,Lisboa e Vale do Tejo,"Unidade Local de Saúde do Estuário do Tejo, EPE",43.0,729.0,4832.0,1759.0,100.0,173.0,38.0,7674.0
 2026-08-01,2026,8,Lisboa e Vale do Tejo,"Unidade Local de Saúde do Estuário do Tejo, EPE",24.0,646.0,4637.0,1783.0,78.0,165.0,47.0,7380.0
-2013-01-01,2013,1,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,8247.0,8247.0
-2013-02-01,2013,2,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,7572.0,7572.0
-2013-03-01,2013,3,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,8621.0,8621.0
-2013-04-01,2013,4,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,6917.0,6917.0
-2013-05-01,2013,5,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,,7411.0
-2013-06-01,2013,6,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,,7089.0
-2013-07-01,2013,7,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,,7911.0
-2013-08-01,2013,8,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,8625.0,8625.0
-2013-09-01,2013,9,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,7049.0,7049.0
-2013-10-01,2013,10,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,6726.0,6726.0
-2013-11-01,2013,11,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,7409.0,7409.0
-2013-12-01,2013,12,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,8206.0,8206.0
-2014-01-01,2014,1,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,8754.0,8754.0
-2014-02-01,2014,2,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,7657.0,7657.0
-2014-03-01,2014,3,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,7818.0,7818.0
-2014-04-01,2014,4,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,7458.0,7458.0
-2014-05-01,2014,5,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,7826.0,7826.0
-2014-06-01,2014,6,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,7710.0,7710.0
-2014-07-01,2014,7,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,8343.0,8343.0
-2014-08-01,2014,8,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,9272.0,9272.0
-2014-09-01,2014,9,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,7675.0,7675.0
-2014-10-01,2014,10,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,8073.0,8073.0
-2014-11-01,2014,11,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,7462.0,7462.0
-2014-12-01,2014,12,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,7911.0,7911.0
-2015-01-01,2015,1,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,8710.0,8710.0
-2015-02-01,2015,2,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,7502.0,7502.0
-2015-03-01,2015,3,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,7899.0,7899.0
-2015-04-01,2015,4,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,8616.0,8616.0
-2015-05-01,2015,5,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,7902.0,7902.0
-2015-06-01,2015,6,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,7604.0,7604.0
-2015-07-01,2015,7,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,8704.0,8704.0
-2015-08-01,2015,8,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,8893.0,8893.0
-2015-09-01,2015,9,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,7192.0,7192.0
-2015-10-01,2015,10,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,7353.0,7353.0
-2015-11-01,2015,11,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,,7132.0
-2015-12-01,2015,12,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,,7693.0
-2016-01-01,2016,1,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",14.0,503.0,2203.0,1373.0,14.0,125.0,,8332.0
+2015-12-01,2015,12,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,,
+2016-01-01,2016,1,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",14.0,503.0,2203.0,1373.0,14.0,125.0,4100.0,8332.0
 2016-02-01,2016,2,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",6.0,486.0,2135.0,1269.0,8.0,124.0,3744.0,7772.0
 2016-03-01,2016,3,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",8.0,534.0,2375.0,1427.0,19.0,156.0,3939.0,8458.0
 2016-04-01,2016,4,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",17.0,464.0,2393.0,1560.0,13.0,132.0,3734.0,8313.0
@@ -5959,18 +5866,6 @@
 2016-10-01,2016,10,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",11.0,429.0,2023.0,1433.0,14.0,89.0,3505.0,7504.0
 2016-11-01,2016,11,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",6.0,359.0,1919.0,1670.0,10.0,90.0,3591.0,7645.0
 2016-12-01,2016,12,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",11.0,516.0,2464.0,1706.0,5.0,96.0,4676.0,9474.0
-2017-01-01,2017,1,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,8022.0,8022.0
-2017-02-01,2017,2,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,6738.0,6738.0
-2017-03-01,2017,3,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,7338.0,7338.0
-2017-04-01,2017,4,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,6929.0,6929.0
-2017-05-01,2017,5,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,7674.0,7674.0
-2017-06-01,2017,6,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,7914.0,7914.0
-2017-07-01,2017,7,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,8544.0,8544.0
-2017-08-01,2017,8,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,9097.0,9097.0
-2017-09-01,2017,9,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,7364.0,7364.0
-2017-10-01,2017,10,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,7685.0,7685.0
-2017-11-01,2017,11,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,7202.0,7202.0
-2017-12-01,2017,12,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",,,,,,,7719.0,7719.0
 2018-01-01,2018,1,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",11.0,410.0,2239.0,1569.0,11.0,90.0,4643.0,8973.0
 2018-02-01,2018,2,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",8.0,448.0,2055.0,1314.0,15.0,70.0,4118.0,8028.0
 2018-03-01,2018,3,Alentejo,"Unidade Local de Saúde do Litoral Alentejano, EPE",8.0,403.0,2091.0,1644.0,10.0,94.0,3809.0,8059.0
@@ -6139,10 +6034,7 @@
 2026-06-01,2026,6,Lisboa e Vale do Tejo,"Unidade Local de Saúde do Médio Tejo, EPE",45.0,1052.0,6284.0,3900.0,64.0,564.0,42.0,11951.0
 2026-07-01,2026,7,Lisboa e Vale do Tejo,"Unidade Local de Saúde do Médio Tejo, EPE",48.0,1150.0,6467.0,4369.0,88.0,438.0,28.0,12588.0
 2026-08-01,2026,8,Lisboa e Vale do Tejo,"Unidade Local de Saúde do Médio Tejo, EPE",35.0,1129.0,6684.0,4527.0,85.0,421.0,28.0,12909.0
-2013-01-01,2013,1,Norte,"Unidade Local de Saúde do Nordeste, EPE",,,,,,,8404.0,8404.0
-2013-02-01,2013,2,Norte,"Unidade Local de Saúde do Nordeste, EPE",,,,,,,12040.0,12040.0
-2013-03-01,2013,3,Norte,"Unidade Local de Saúde do Nordeste, EPE",,,,,,,,11496.0
-2013-04-01,2013,4,Norte,"Unidade Local de Saúde do Nordeste, EPE",,,,,,,,9502.0
+2013-04-01,2013,4,Norte,"Unidade Local de Saúde do Nordeste, EPE",,,,,,,,
 2013-05-01,2013,5,Norte,"Unidade Local de Saúde do Nordeste, EPE",38.0,948.0,8243.0,4040.0,29.0,295.0,,7342.0
 2013-06-01,2013,6,Norte,"Unidade Local de Saúde do Nordeste, EPE",63.0,1716.0,11011.0,5351.0,58.0,302.0,,9611.0
 2013-07-01,2013,7,Norte,"Unidade Local de Saúde do Nordeste, EPE",25.0,933.0,6560.0,2621.0,33.0,291.0,,10466.0
